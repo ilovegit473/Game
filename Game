@@ -1,0 +1,29 @@
+import time
+
+def start_game():
+    print("--- Welcome to the Dungeon Escape ---")
+    time.sleep(1)
+    print("You wake up in a cold, damp cell. The door is slightly ajar.")
+    
+    choice = input("Do you (1) stay in the cell or (2) sneak out? ")
+    
+    if choice == "1":
+        print("You stayed. Eventually, a guard finds you. Game Over.")
+    elif choice == "2":
+        hallway()
+    else:
+        print("Invalid choice. The ceiling collapses. Game Over.")
+
+def hallway():
+    print("\nYou are in a dimly lit hallway. There is a chest and a heavy door.")
+    choice = input("Do you (1) open the chest or (2) try the door? ")
+    
+    if choice == "1":
+        print("It's a trap! A mimic eats you. Game Over.")
+    elif choice == "2":
+        print("The door is unlocked! You step out into the sunlight. YOU WIN!")
+    else:
+        print("You tripped over your own feet. Game Over.")
+
+if __name__ == "__main__":
+    start_game()
